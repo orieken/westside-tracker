@@ -1,0 +1,15 @@
+node_modules
+dist
+.DS_Store
+.idea
+*.local
+.env
+*.zip
+docs/
+*firebase-adminsdk*.json
+*service-account*.json
+backend/cloud-run-env.yaml
+backend/.venv
+backend/**/__pycache__
+.pytest_cache
+coverage
